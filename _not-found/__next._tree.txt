@@ -1,4 +1,4 @@
-:HL["/wooden-packaging-preview/_next/static/chunks/28p657bx-lxoh.css","style"]
+:HL["/wooden-packaging-preview/_next/static/chunks/2tngxkwdmgqs7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"uk4EJUH9_R09vDJSsQGMx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jpvJ1PPkkFIedPbARGqLC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
