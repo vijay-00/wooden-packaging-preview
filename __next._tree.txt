@@ -1,0 +1,8 @@
+:HL["/wooden-packaging-preview/_next/static/chunks/1m-nouo_tweqa.css","style"]
+:HL["/wooden-packaging-preview/_next/static/media/0264c3c98799c37c-s.p.0fuf3937kiol3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wooden-packaging-preview/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wooden-packaging-preview/_next/static/media/5151bb70dd75a85b-s.p.1n10e_apdb6ux.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wooden-packaging-preview/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wooden-packaging-preview/_next/static/chunks/19rhlcx2srev9.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"Dk_LYnHYJnT1ZvKVCMzbf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
