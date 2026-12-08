@@ -5,4 +5,4 @@
 :HL["/wooden-packaging-preview/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wooden-packaging-preview/_next/static/chunks/19rhlcx2srev9.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"CUJlYjIH6bRc_1FVTroRY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uk4EJUH9_R09vDJSsQGMx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
